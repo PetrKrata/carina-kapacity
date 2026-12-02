@@ -19,8 +19,8 @@
         'carina-skolni-prehled-resource';
 
 
-    const VYCHOZI_OD = '2026-09';
-    const VYCHOZI_DO = '2027-01';
+    const VYCHOZI_OD = '2027-02';
+    const VYCHOZI_DO = '2027-06';
 
     // JavaScript getDay():
     // 0 = ne
